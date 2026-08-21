@@ -27,7 +27,7 @@
     "number": "#D19A66",
     "operator": "#ABB2BF8C",
     "comment": {
-      "foreground": "#495057",
+      "foreground": "#cbcf91",
       "fontStyle": "italic"
     },
     "decorator": "#C678DD",
@@ -40,7 +40,8 @@
     "widget.shadow": "#00000080",
     "editor.background": "#000000",
     "editor.foreground": "#E9ECEF",
-    "editor.lineHighlightBackground": "#111111",
+    "editor.lineHighlightBackground": "#1073cf2d",
+    "editor.lineHighlightBorder": "#9fced11f",
     "editor.selectionBackground": "#333333",
     "editor.inactiveSelectionBackground": "#33333380",
     "editor.selectionHighlightBackground": "#333333A0",
@@ -112,7 +113,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#495057",
+        "foreground": "#cbcf91",
         "fontStyle": "italic"
       }
     },
